@@ -65,7 +65,7 @@ insert the excitation dichroic with the reflective side facing upward.</p>
 
 <br/>
 
-**See our CMOS Guide (add hyperlink when finished) for more detailed wiring information.** 
+**See our CMOS Guide for more detailed wiring information.** 
 
 
 ***
